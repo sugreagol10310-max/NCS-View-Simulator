@@ -1,0 +1,757 @@
+{
+    "id": "wmgrnv0-oUc",
+    "title": "Tetrix Bass Feat. Veela - The Light [NCS Release]",
+    "channel": "NoCopyrightSounds",
+    "channel_id": "UC_aEa8K-EOJ3D6gOs7HcyNg",
+    "upload_date": "2013-03-31",
+    "upload_time": {
+        "utc": "2013-03-31T14:46:58Z",
+        "source": "YOUSTAT-2014"
+    },
+    "archived_thumbnail": null,
+    "duration": 187,
+    "views": 785293,
+    "views_date": "2014-11-14",
+    "likes": 1863,
+    "dislikes": 18,
+    "rating": null,
+    "ratings": null,
+    "first_seen": "2013-04-09",
+    "last_seen": "2018-10-23",
+    "sources": [
+        "CC-MAIN-2015-14",
+        "CC-MAIN-2015-48",
+        "CC-MAIN-2016-07",
+        "CC-MAIN-2017-04",
+        "CC-MAIN-2017-13",
+        "CC-MAIN-2017-17",
+        "CC-MAIN-2017-26",
+        "CC-MAIN-2018-13",
+        "CC-MAIN-2018-22",
+        "CC-MAIN-2018-39",
+        "CC-MAIN-2018-43",
+        "WB-HTML-2013",
+        "WB-HTML-2014",
+        "YOUSTAT-2014",
+        "WBVIDEO-FILE"
+    ],
+    "appeared": {
+        "times": 147,
+        "lists": 69,
+        "stored_by_kind": {
+            "suggested": 26,
+            "channel": 32,
+            "playlist": 11
+        }
+    },
+    "youtube_today": {
+        "state": "ok",
+        "label": "available",
+        "checked": "2026-12-08 06:55"
+    },
+    "views_history": [
+        {
+            "date": "2013-04-09",
+            "views": 19772,
+            "from": "page",
+            "kinds": [
+                "watch",
+                "suggested"
+            ]
+        },
+        {
+            "date": "2013-04-13",
+            "views": 23141,
+            "from": "lists",
+            "kinds": [
+                "suggested",
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-04-16",
+            "views": 26312,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2013-04-23",
+            "views": 33364,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-04-25",
+            "views": 35421,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-04-30",
+            "views": 40169,
+            "from": "lists",
+            "kinds": [
+                "suggested",
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-05-02",
+            "views": 41846,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-05-10",
+            "views": 48912,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-05-13",
+            "views": 51844,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-05-18",
+            "views": 56267,
+            "from": "page",
+            "kinds": [
+                "watch",
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-06-02",
+            "views": 68260,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-06-03",
+            "views": 68387,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-06-09",
+            "views": 72881,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-06-13",
+            "views": 74887,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2013-06-20",
+            "views": 79009,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2013-06-21",
+            "views": 80006,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-06-22",
+            "views": 80681,
+            "from": "page",
+            "kinds": [
+                "watch"
+            ]
+        },
+        {
+            "date": "2013-06-28",
+            "views": 84804,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-06-30",
+            "views": 86593,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-07-01",
+            "views": 88286,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2013-07-02",
+            "views": 89001,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2013-07-03",
+            "views": 90234,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2013-07-04",
+            "views": 91179,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2013-07-05",
+            "views": 91338,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2013-07-06",
+            "views": 92595,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2013-07-19",
+            "views": 107242,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-08-06",
+            "views": 125671,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-08-13",
+            "views": 133462,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-08-16",
+            "views": 136956,
+            "from": "lists",
+            "kinds": [
+                "channel",
+                "playlist"
+            ]
+        },
+        {
+            "date": "2013-08-17",
+            "views": 137799,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-08-18",
+            "views": 138610,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-08-20",
+            "views": 140971,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-08-23",
+            "views": 144247,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-08-30",
+            "views": 151465,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-09-02",
+            "views": 154008,
+            "from": "lists",
+            "kinds": [
+                "channel",
+                "playlist"
+            ]
+        },
+        {
+            "date": "2013-09-03",
+            "views": 155091,
+            "from": "lists",
+            "kinds": [
+                "channel",
+                "playlist"
+            ]
+        },
+        {
+            "date": "2013-09-04",
+            "views": 156428,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-09-07",
+            "views": 159714,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-09-10",
+            "views": 162220,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-09-11",
+            "views": 163215,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-09-12",
+            "views": 164194,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-10-05",
+            "views": 189497,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-10-28",
+            "views": 214630,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-10-29",
+            "views": 215554,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-10-31",
+            "views": 217967,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-11-03",
+            "views": 220922,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-11-14",
+            "views": 231650,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-11-15",
+            "views": 232597,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-11-16",
+            "views": 233734,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-11-17",
+            "views": 234808,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-11-19",
+            "views": 236179,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-11-20",
+            "views": 236907,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-11-25",
+            "views": 243133,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-11-26",
+            "views": 244052,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-11-27",
+            "views": 245633,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2013-12-28",
+            "views": 269891,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2014-02-16",
+            "views": 306198,
+            "from": "lists",
+            "kinds": [
+                "channel",
+                "playlist"
+            ]
+        },
+        {
+            "date": "2014-03-02",
+            "views": 315986,
+            "from": "lists",
+            "kinds": [
+                "suggested",
+                "channel"
+            ]
+        },
+        {
+            "date": "2014-03-10",
+            "views": 322363,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2014-04-01",
+            "views": 339606,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2014-04-20",
+            "views": 356091,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2014-04-24",
+            "views": 360146,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2014-06-01",
+            "views": 398341,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2014-06-25",
+            "views": 435528,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2014-07-05",
+            "views": 453255,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2014-07-15",
+            "views": 471149,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2014-07-27",
+            "views": 494522,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2014-08-12",
+            "views": 524474,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2014-08-14",
+            "views": 529423,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2014-08-23",
+            "views": 549906,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2014-08-24",
+            "views": 549906,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2014-09-18",
+            "views": 598175,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2014-09-21",
+            "views": 604111,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2014-09-22",
+            "views": 606182,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2014-09-25",
+            "views": 611470,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2014-11-04",
+            "views": 738272,
+            "from": "lists",
+            "kinds": [
+                "embed"
+            ]
+        },
+        {
+            "date": "2014-11-14",
+            "views": 785293,
+            "from": "page",
+            "kinds": [
+                "watch",
+                "dataset"
+            ]
+        },
+        {
+            "date": "2014-12-27",
+            "views": 950076,
+            "from": "lists",
+            "kinds": [
+                "channel"
+            ]
+        },
+        {
+            "date": "2017-06-27",
+            "views": 5616925,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2018-03-21",
+            "views": 6423785,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        },
+        {
+            "date": "2018-09-20",
+            "views": 6835928,
+            "from": "lists",
+            "kinds": [
+                "suggested"
+            ]
+        }
+    ],
+    "captures": [
+        {
+            "date": "2013-04-09",
+            "source": "WB-HTML-2013",
+            "available": true,
+            "views": 19772,
+            "likes": 865,
+            "dislikes": 11,
+            "url": "www.youtube.com/watch?v=wmgrnv0-oUc&gl=US&hl=en",
+            "link": "https://web.archive.org/web/20130409215333/http://www.youtube.com/watch?v=wmgrnv0-oUc&gl=US&hl=en",
+            "kind": "page"
+        },
+        {
+            "date": "2013-05-18",
+            "source": "WB-HTML-2013",
+            "available": true,
+            "views": 56267,
+            "likes": 1467,
+            "dislikes": 15,
+            "url": "m.youtube.com/watch?hl=en&client=mv-google&gl=US&v=wmgrnv0-oUc",
+            "link": "https://web.archive.org/web/20130518065122/http://m.youtube.com/watch?hl=en&client=mv-google&gl=US&v=wmgrnv0-oUc",
+            "kind": "page"
+        },
+        {
+            "date": "2013-06-22",
+            "source": "WB-HTML-2013",
+            "available": true,
+            "views": 80681,
+            "likes": 1863,
+            "dislikes": 18,
+            "url": "www.youtube.com/watch?hl=en&client=mv-google&gl=US&v=wmgrnv0-oUc",
+            "link": "https://web.archive.org/web/20130622113317/http://www.youtube.com/watch?hl=en&client=mv-google&gl=US&v=wmgrnv0-oUc",
+            "kind": "page"
+        },
+        {
+            "date": "2014-11-14",
+            "source": "YOUSTAT-2014",
+            "available": true,
+            "views": 785293,
+            "likes": null,
+            "dislikes": null,
+            "kind": "api"
+        }
+    ],
+    "url": "https://tvaggregator.pl/youtube/video.php?id=wmgrnv0-oUc"
+}
