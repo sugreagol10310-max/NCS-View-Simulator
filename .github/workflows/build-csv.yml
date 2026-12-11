@@ -1,0 +1,36 @@
+
+name: Build Common CSV
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'data/raw/**'
+      - 'src/**'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+
+      - name: Build CSV
+        run: python src/build_common_csv.py
+
+      - name: Commit CSV
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/processed/observations.csv
+          git diff --cached --quiet || git commit -m "Update observations.csv"
+          git push
